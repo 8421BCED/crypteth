@@ -20,7 +20,7 @@ import database as db
 # ============================================================================
 # CONFIGURATION
 # ============================================================================
-
+#i am daniel nice to meet you 
 # Enable logging
 CHAIN_IDS = {
     "ethereum": 1,
