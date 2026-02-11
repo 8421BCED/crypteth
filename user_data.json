@@ -1,0 +1,69 @@
+{
+  "6024631260": {
+    "user_id": "6024631260",
+    "name": "Daniel",
+    "language": "en",
+    "wallet": "0x742d35Cc6634C0532925a3b844Bc9e7595f0bEb0",
+    "created_at": "2026-02-11T19:56:39.337587",
+    "trades": [
+      {
+        "amount": 1.0,
+        "price_usd": 1940.02,
+        "eth_price": 1940.02,
+        "tx_hash": "0x05e6e71aa2d72e10ad4fc8ec8bf3e56b20b65a40a8bdeb515503afd906cff00d",
+        "type": "BUY",
+        "timestamp": "2026-02-11T20:32:47.700629",
+        "trade_id": "trade_1770822167_4480"
+      }
+    ],
+    "balance_history": [],
+    "notifications": true,
+    "last_activity": "2026-02-11T20:32:47.700755"
+  },
+  "1226504525": {
+    "user_id": "1226504525",
+    "name": "Benhur Lee.A.K",
+    "language": "en",
+    "wallet": "0x0C0C4155cC8D29Dc4D6Bee22986B697680E22178",
+    "chain_id": 1,
+    "created_at": "2026-02-11T21:05:48.525693",
+    "trades": [
+      {
+        "amount": 0.1,
+        "price_usd": 193.48000000000002,
+        "eth_price": 1934.8,
+        "tx_hash": "0xaadee8d747536a4d3b67679a9ed0ada8dd74cd3ac7a66d27e148b6a1fef7ae4d",
+        "type": "BUY",
+        "timestamp": "2026-02-11T21:15:27.604897",
+        "trade_id": "trade_1770824727_6888"
+      }
+    ],
+    "balance_history": [],
+    "notifications": true,
+    "last_activity": "2026-02-11T21:15:27.605118",
+    "favorites": []
+  },
+  "6881665048": {
+    "user_id": "6881665048",
+    "name": "Zero",
+    "language": "en",
+    "wallet": "0x0C0C4155cC8D29Dc4D6Bee22986B697680E22178",
+    "chain_id": 1,
+    "created_at": "2026-02-11T21:26:37.011271",
+    "trades": [
+      {
+        "amount": 0.001,
+        "price_usd": 1.93052,
+        "eth_price": 1930.52,
+        "tx_hash": "0x006c8676920cd6a910e3ad6add1ee1b09e5780385c9a431a803579820e9ea9fc",
+        "type": "BUY",
+        "timestamp": "2026-02-11T21:31:14.299150",
+        "trade_id": "trade_1770825674_7858"
+      }
+    ],
+    "balance_history": [],
+    "notifications": true,
+    "last_activity": "2026-02-11T21:31:14.299313",
+    "favorites": []
+  }
+}
