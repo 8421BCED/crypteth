@@ -14,11 +14,20 @@
         "type": "BUY",
         "timestamp": "2026-02-11T20:32:47.700629",
         "trade_id": "trade_1770822167_4480"
+      },
+      {
+        "amount": 0.1,
+        "price_usd": 192.209,
+        "eth_price": 1922.09,
+        "tx_hash": "0x5335d4eae04c844a716867b7a68942ab3a5a2438160ae8b2c8bd200ee8141868",
+        "type": "BUY",
+        "timestamp": "2026-02-11T23:37:27.866211",
+        "trade_id": "trade_1770833247_7418"
       }
     ],
     "balance_history": [],
     "notifications": true,
-    "last_activity": "2026-02-11T20:32:47.700755"
+    "last_activity": "2026-02-11T23:37:27.866436"
   },
   "1226504525": {
     "user_id": "1226504525",

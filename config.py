@@ -4,18 +4,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Telegram Bot
-BOT_TOKEN = "8104776063:AAHumM1iN3HsRG-qpxN-iaPpvByNcp4w_Iw"
-BOT_USERNAME = "@P0531d0nBot"
-
-# Etherscan API
-ETHERSCAN_API_KEY = "IKAJXR96PCCANB1PP8B3NXNNS2CP3QIQNE"
-
-# OpenRouter API for AI analysis
-OPENROUTER_API_KEY = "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"  # You said you have this!
-
-# RobinPump.fun API (from our previous discovery)
-ROBINPUMP_API = "https://api.goldsky.com/api/public/project_cmjjrebt3mxpt01rm9yi04vqq/subgraphs/pump-charts/v2/gn"
 
 # Trading settings
 MIN_TRADE_AMOUNT = 0.001  # ETH
